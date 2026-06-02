@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Цвета приложения (светло-зеленый) -->
+    <color name="primary_green">#4CAF50</color>
+    <color name="primary_green_dark">#388E3C</color>
+    <color name="primary_green_light">#81C784</color>
+
+    <!-- Базовые цвета -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Дополнительные цвета -->
+    <color name="green_income">#4CAF50</color>
+    <color name="red_expense">#F44336</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#E0E0E0</color>
+    <color name="gray_dark">#666666</color>
+    <color name="blue_accent">#2196F3</color>
+    <color name="chip_selected">#4CAF50</color>
+    <color name="chip_normal">#757575</color>
+
+    <!-- Цвета для темной темы -->
+    <color name="dark_card">#FF1E1E1E</color>
+    <color name="light_background">#FFF5F5F5</color>
+    <color name="dark_background">#FF121212</color>
+
+    <!-- TimePicker labels background (day theme) -->
+    <color name="timepicker_label_bg">#00000000</color>
+
+    <!-- Reminder button disabled colors (day theme) -->
+    <color name="reminder_button_disabled_bg">#FFEFEFEF</color>
+    <color name="reminder_button_disabled_text">#FF666666</color>
+</resources>

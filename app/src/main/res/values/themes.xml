@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.MyFinance" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Более современная типографика (системный sans-serif) -->
+        <item name="android:fontFamily">sans-serif</item>
+        <!-- Единый цвет обводки для полей ввода (OutlinedBox/TextInputLayout) -->
+        <item name="colorControlNormal">@color/primary_green</item>
+        <item name="colorControlActivated">@color/primary_green</item>
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorPrimaryVariant">@color/primary_green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/primary_green_light</item>
+        <item name="colorSecondaryVariant">@color/primary_green</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/primary_green_dark</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/light_background</item>
+
+        <!-- Colors for text -->
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/gray_dark</item>
+
+        <!-- Card background -->
+        <item name="cardBackgroundColor">@color/white</item>
+
+        <!-- Background for layouts -->
+        <item name="android:background">@color/light_background</item>
+
+        <!-- Toolbar style - без фона, черный текст -->
+        <item name="android:toolbarStyle">@style/ToolbarStyleLight</item>
+
+        <!-- Стиль для меню -->
+        <item name="android:itemTextAppearance">@style/MenuTextStyle</item>
+    </style>
+
+    <!-- Стиль для тулбара (светлая тема) - прозрачный фон, черный текст -->
+    <style name="ToolbarStyleLight" parent="Widget.MaterialComponents.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:titleTextColor">@color/black</item>
+        <item name="android:subtitleTextColor">@color/black</item>
+        <item name="android:colorControlNormal">@color/black</item>
+    </style>
+
+    <!-- Стиль для текста в меню (светлая тема) -->
+    <style name="MenuTextStyle" parent="@android:style/TextAppearance.Widget.IconMenu.Item">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+</resources>

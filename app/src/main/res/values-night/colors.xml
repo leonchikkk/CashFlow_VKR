@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Более приятные тёмно-серые оттенки вместо “почти чёрного” -->
+    <color name="dark_background">#FF1B1B1F</color>
+    <color name="dark_card">#FF212127</color>
+
+    <!-- Текст/делители -->
+    <color name="gray_light">#FF2B2B33</color>
+    <color name="gray_medium">#FFA9A9B0</color>
+    <color name="gray_dark">#FF7B7B83</color>
+
+    <!-- Неактивные элементы (чипы/кнопки) -->
+    <color name="chip_normal">#FF55565D</color>
+    <color name="chip_selected">#FF4CAF50</color>
+
+    <!-- TimePicker labels background (night theme) -->
+    <color name="timepicker_label_bg">@color/gray_light</color>
+
+    <!-- Reminder button disabled colors (night theme) -->
+    <color name="reminder_button_disabled_bg">@color/dark_card</color>
+    <color name="reminder_button_disabled_text">@color/gray_dark</color>
+</resources>
+

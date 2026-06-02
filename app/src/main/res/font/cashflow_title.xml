@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<font-family xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- Outfit variable: жирное начертание (wght 700) для заголовка -->
+    <font
+        android:font="@font/outfit"
+        android:fontStyle="normal"
+        android:fontWeight="700"
+        app:fontVariationSettings="'wght' 700" />
+</font-family>
